@@ -121,7 +121,7 @@ public class ClanChatWarningsPlugin extends Plugin {
                                 try {
                                     submitRemoteName(name);
                                 } catch (Exception e) {
-                                    e.printStackTrace();
+                                    log.error(e.getLocalizedMessage());
                                 }
                             }
                         });
@@ -137,7 +137,7 @@ public class ClanChatWarningsPlugin extends Plugin {
                                 try {
                                     submitRemoteName(name);
                                 } catch (Exception e) {
-                                    e.printStackTrace();
+                                    log.error(e.getLocalizedMessage());
                                 }
                             });
             }
